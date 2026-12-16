@@ -4,9 +4,9 @@ Sistema backend desenvolvido para gestão de lojas virtuais.
 
 ## Arquitetura
 - Spring Boot
-- PostgreSQL
+- Banco de dados PostgreSQL hospedado no Neon
 - Docker
-- Deploy no Render
+- Deploy da aplicação no Render
 - Autenticação JWT
 - Controle de acesso por perfil
 - Arquitetura em camadas
